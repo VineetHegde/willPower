@@ -1,0 +1,34 @@
+{
+  "battery": {
+    "description": "Main power source. Rust detects 'style' (flat/stick) and 'status' (Good/Maintenance/Critical).",
+    "image_base_path": "/assets/internals/battery/battery",
+    "variants": {
+      "flat": {
+        "css": "bottom-[-15%] right-[5%] w-[50%]"
+      },
+      "stick": {
+        "css": "top-[2%] left-1/2 -translate-x-1/2 w-[85%]"
+      }
+    }
+  },
+
+  "fan": {
+    "description": "Cooling fans. Rust detects 'count' (1 or 2). JSON defines positions.",
+    "image_base_path": "/assets/internals/fan/fan",
+    "profiles": {
+      "1": [
+        { "css": "top-[-5%] right-[43%] w-[55%]" }
+      ],
+      "2": [
+        { "css": "top-[-5%] right-[5%] w-[55%]" },
+        { "css": "top-[-5%] left-[5%] w-[55%]" }
+      ]
+    }
+  },
+
+  "cpu": {
+    "description": "Processor. Static position.",
+    "image_base_path": "/assets/internals/cpu/cpu_overlay",
+    "css": "top-[25%] left-1/2 -translate-x-1/2 w-[15%]"
+  }
+}
